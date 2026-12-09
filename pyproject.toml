@@ -1,0 +1,17 @@
+[build-system]
+requires = ["maturin>=1.8,<2"]
+build-backend = "maturin"
+
+[project]
+name = "burn-interpolants"
+version = "0.1.0"
+description = "Minimal stochastic interpolants trained with Burn"
+requires-python = ">=3.10,<3.14"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+notebook = ["ipykernel", "jupyterlab", "matplotlib"]
+
+[tool.maturin]
+features = ["python"]
+module-name = "burn_interpolants"
