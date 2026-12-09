@@ -120,8 +120,8 @@ The transport plot shows both the wrapped phase plane and unwrapped angles versu
 Sample $x_0$ uniformly on the torus, $x_1$ from the target data, and $t$ uniformly on $[0,1]$. The shortest geodesic displacement and the training example are
 
 $$
-\delta=\operatorname{wrap}(x_1-x_0),\qquad
-x_t=\operatorname{wrap}(x_0+t\delta),\qquad
+\delta=\mathrm{wrap}(x_1-x_0),\qquad
+x_t=\mathrm{wrap}(x_0+t\delta),\qquad
 v_{\mathrm{target}}=\delta.
 $$
 
