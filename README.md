@@ -1,4 +1,5 @@
 # Stochastic interpolants in Rust/Burn
+![work in progress](https://raw.githubusercontent.com/minorllama/ml-notebooks/refs/heads/main/assets/wip.svg)
 
 This is a small library for learning transport between two sets of samples. Each coordinate lives on a line or a circle, so the same API handles $\mathbb R^d$, a flat torus, and mixed spaces. It supports independent and paired endpoint draws, geodesic flow matching, and a Gaussian interpolant with velocity and denoiser regression. The samplers use explicit midpoint for the ODE and Euler–Maruyama for the forward SDE.
 
